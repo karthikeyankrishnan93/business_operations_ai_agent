@@ -1,0 +1,15 @@
+openai
+python-dotenv
+pydantic
+psycopg2-binary
+requests
+sentence-transformers
+qdrant-client
+pytest
+pytest-mock
+streamlit
+fastapi
+uvicorn
+httpx
+reportlab
+pytest-cov

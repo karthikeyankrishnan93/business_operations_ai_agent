@@ -1,0 +1,25 @@
+WORK FROM HOME POLICY
+Document Type: Sample HR Policy
+Department: Human Resources
+Year: 2026
+
+1. Eligibility
+Employees may be eligible for work-from-home arrangements based on their job responsibilities and company approval.
+
+2. Approval
+Employees must obtain approval from their reporting manager before working remotely.
+
+3. Availability
+Employees working remotely must remain available during their assigned working hours.
+
+4. Communication
+Employees must attend scheduled meetings and respond to official work communications.
+
+5. Data Security
+Employees must protect company information and use approved devices and secure network connections.
+
+6. Performance
+Employees working remotely are expected to complete their assigned responsibilities and deliverables.
+
+7. Important Note
+This is sample policy content created for the Business Operations AI Agent assessment. It is not an official company policy.

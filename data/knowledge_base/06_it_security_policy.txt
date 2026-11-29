@@ -1,0 +1,28 @@
+IT SECURITY POLICY
+Document Type: Sample HR Policy
+Department: Information Technology
+Year: 2026
+
+1. Password Security
+Employees must use strong passwords and must not share passwords with anyone.
+
+2. Account Access
+Employees may access only the systems and information authorized for their roles.
+
+3. Multi-Factor Authentication
+Employees should use multi-factor authentication wherever it is supported and required.
+
+4. Data Protection
+Confidential company and customer information must be stored and shared only through approved systems.
+
+5. Email Security
+Employees must not open suspicious email attachments or click unknown links.
+
+6. Device Security
+Company devices must be protected with approved security software and screen locks.
+
+7. Security Incidents
+Lost devices, suspected data breaches, and security incidents must be reported to the IT department immediately.
+
+8. Important Note
+This is sample policy content created for the Business Operations AI Agent assessment. It is not an official company policy.

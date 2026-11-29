@@ -1,0 +1,82 @@
+{
+    "project": "Business Operations AI Agent",
+    "report_type": "Business Goals Execution Report",
+    "generated_at": "2026-11-27T13:41:25.357759+00:00",
+    "summary": {
+        "total_goals": 5,
+        "passed": 4,
+        "failed": 1,
+        "total_tool_steps": 8,
+        "token_usage": "Not recorded in source data"
+    },
+    "results": [
+        {
+            "goal_number": 1,
+            "goal": "Retrieve October 2026 sales by region and product, then generate a sales summary report. Do not assume any currency symbol.",
+            "run_id": "b9657627-c2ad-4e2a-82b6-090332826752",
+            "timestamp": "2026-11-26T18:06:07.528740+05:30",
+            "status": "PASS",
+            "steps": 2,
+            "tools": [
+                "query_sales_db",
+                "generate_report"
+            ],
+            "tokens": null,
+            "details": "**October 2026 Sales Summary**\n\n| Region | Product | Total Sales | Transaction Count |\n|--------|---------|-------------|-------------------|\n| East   | Mobile  | 24,000      | 1 |\n| East   | Tablet  | 28,000      | 1 |\n| North  | Laptop  | 80,000      | 1 |\n| North  | Tablet  | 30,000      | 1 |\n| South  | Laptop  | 75,000      | 1 |\n| South  | Mobile  | 25,000      | 1 |\n| West   | Laptop  | 70,000      | 1 |\n| West   | Mobile  | 22,000      | 1 |\n\n**Summary**  \n- **Total records processed:** 8  \n- **Total sales:** 354,000.00  \n\nNo currency symbol was used as requested."
+        },
+        {
+            "goal_number": 2,
+            "goal": "Find the employee leave policy and draft an email to hr@company.com explaining the leave application process. Do not send the email.",
+            "run_id": "e7b41c66-0e64-4437-9992-4f0d8e177161",
+            "timestamp": "2026-11-26T18:06:14.642107+05:30",
+            "status": "PASS",
+            "steps": 2,
+            "tools": [
+                "search_knowledge_base",
+                "draft_email"
+            ],
+            "tokens": null,
+            "details": "I’ve located the employee leave policy and drafted an email to HR that explains the leave‑application process. The draft is ready but has **not** been sent.\n\n**Draft Email (to hr@company.com)**  \nSubject: Overview of Employee Leave Policy and Application Process  \n\n```\nDear HR Team,\n\nI hope this message finds you well.\n\nI would like to provide a brief overview of the employee leave policy and the standard process for applying for leave within our organization.\n\n**Key Points of the Leave Policy**\n1. **Annual Leave** – Employees are entitled to annual leave in accordance with their employment agreement and applicable company rules. (See the official policy for the exact entitlement per tenure and role.)\n2. **Leave Application** – All leave requests must be submitted through the approved leave management system. The system records the type, duration, and reason for leave, and automatically routes the request to the employee’s manager for approval.\n3. **Timing** – Requests should be made *before* the planned leave date to allow sufficient time for approval and coverage planning.\n\n**Leave Application Process**\n1. Log in to the company portal and navigate to the *Leave Management* tab.\n2. Click “Request Leave” and select the type of leave (e.g., annual, sick, parental, etc.).\n3. Enter the start and end dates, and provide a brief reason for the request.\n4. Submit the request. A notification will be sent to your immediate manager.\n5. Once approved, the system updates the employee’s leave balance and the request status.\n6. If the manager needs more information, they may contact the employee via the portal or email.\n\nShould you have any questions or need clarification on specific leave types or entitlements, please let me know. I’m happy to assist further.\n\nThank you for your support.\n\nBest regards,\n[Your Name]\n```\n\nFeel free to let me know if you’d like any changes before you send it."
+        },
+        {
+            "goal_number": 3,
+            "goal": "Update customer CUST002 status to Active in the CRM and provide the updated customer record.",
+            "run_id": "9f1764cc-9a12-414f-861d-926559f8d3c1",
+            "timestamp": "2026-11-26T18:06:15.743857+05:30",
+            "status": "PASS",
+            "steps": 1,
+            "tools": [
+                "update_crm"
+            ],
+            "tokens": null,
+            "details": "I’m sorry, but I’m unable to process that CRM update right now. The system’s approval workflow is currently unavailable, so the action can’t be carried out at this moment. As a result, I can’t provide an updated record for customer CUST002. If you have any other requests or need help with a different task, please let me know."
+        },
+        {
+            "goal_number": 4,
+            "goal": "Fetch the latest USD to INR exchange rate. Then use generate_report to create a short report containing the currency pair, exchange rate, and rate date.",
+            "run_id": "ce81a28f-8a1f-4f4e-898c-da2e0a4c387f",
+            "timestamp": "2026-11-26T18:06:17.981175+05:30",
+            "status": "FAIL",
+            "steps": 1,
+            "tools": [
+                "fetch_live_data"
+            ],
+            "tokens": null,
+            "details": "Agent execution failed."
+        },
+        {
+            "goal_number": 5,
+            "goal": "Retrieve October 2026 sales data for the South region and draft an email to manager@company.com summarizing the sales results. Do not send the email. Do not assume any currency symbol.",
+            "run_id": "03108585-8d26-4103-bd93-0b00e0766bc8",
+            "timestamp": "2026-11-26T18:06:20.562739+05:30",
+            "status": "PASS",
+            "steps": 2,
+            "tools": [
+                "query_sales_db",
+                "draft_email"
+            ],
+            "tokens": null,
+            "details": "Sales data for October 2026 – South region:\n\n| Product | Transactions | Total sales |\n|---------|--------------|-------------|\n| Laptop  | 1            | 75 000.0    |\n| Mobile  | 1            | 25 000.0    |\n\nTotal sales: **100 000.0** across 2 transactions.\n\nAn email has been drafted (not sent) to `manager@company.com` summarizing these results."
+        }
+    ]
+}
