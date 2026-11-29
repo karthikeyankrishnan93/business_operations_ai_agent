@@ -612,3 +612,9 @@ The project also includes:
 - Project setup and environment documentation.
 
 This project provides practical experience in building AI agent applications with business workflow automation, monitoring, safety controls, testing, and documentation.
+
+## GitHub Repository
+
+Source code, project documentation, tests, and implementation details are available in this repository.
+
+Repository: https://github.com/karthikeyankrishnan93/business_operations_ai_agent
